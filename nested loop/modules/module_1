@@ -1,0 +1,44 @@
+from faulthandler import cancel_dump_traceback_later
+import math
+from unittest import result
+
+def calculate_numbers(a,b) :
+    if  a > b:
+        result = a / b
+    
+    elif a < b:
+        result = a**(-b)
+ 
+    elif a == b:
+        result = a * b
+    return result
+while True : 
+     try:
+          a = int (input("enter a value for a:"))
+          b = int (input("enter a value for b:"))
+
+          break
+
+     except ValueError : 
+          print ("enter digits only")
+print("results =",calculate_numbers(a,b))
+
+
+
+
+
+
+
+
+    
+            
+
+
+
+
+
+    
+    
+
+
+
